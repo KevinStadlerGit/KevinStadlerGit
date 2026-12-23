@@ -23,22 +23,15 @@ Ich bin Full-Stack Developer bei **SMC** in Österreich und arbeite vor allem mi
     <td>
       <img src="./assets/csharp.svg" height="32" alt="C#">
       <img src="./assets/pascal.svg" height="32" alt="Pascal">
-      <img src="./assets/java.svg" height="32" alt="Java">
       <img src="./assets/mssql.svg" height="32" alt="SQL Server">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="./assets/html.svg" height="32" alt="HTML">
-      <img src="./assets/css.svg" height="32" alt="CSS">
     </td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
     <td>
       <img src="./assets/git.svg" height="32" alt="Git">
-      <img src="./assets/jira.svg" height="32" alt="Jira">
+      <img src="./assets/claude.svg" height="32" alt="Claude">
+      <img src="./assets/claude-code.svg" height="32" alt="Claude Code">
     </td>
   </tr>
 </table>
