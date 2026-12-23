@@ -10,11 +10,6 @@ Ich bin Full-Stack Developer bei **SMC** in Österreich und arbeite vor allem mi
 <a href="https://www.linkedin.com/in/kevin-stadler-95b487276/"><img src="./assets/linkedin.svg" height="32" alt="LinkedIn"></a>
 <a href="mailto:kevin.stadler91@gmail.com"><img src="./assets/email.svg" height="32" alt="E-Mail"></a>
 
-## Projekte
-
-**[DreamCraft](https://github.com/KevinStadlerGit/DreamCraft)**<br>
-Übungsprojekt: Registrierung und Login mit eigenem Backend und Web-Frontend.
-
 ## Stack
 
 <table>
